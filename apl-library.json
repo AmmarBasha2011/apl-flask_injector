@@ -1,20 +1,20 @@
 {
-  "name": "flask_injector",
-  "package": "Flask-Injector",
-  "version": "1.0.0",
-  "title": "مكتبة flask_injector — مكتبة flask_injector للغة APL للغة APL",
-  "description": "مكتبة flask_injector للغة APL. كلمات عربية للغة APL تلف حزمة flask_injector.",
-  "entry": "flask_injector_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "Flask-Injector"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flask_injector"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flask_injector"
+ "name": "flask_injector",
+ "package": "Flask-Injector",
+ "version": "1.0.0",
+ "title": "مكتبة flask_injector للغة APL",
+ "description": "مكتبة flask_injector للغة APL. كلمات عربية للغة APL تلف حزمة flask_injector.",
+ "entry": "flask_injector_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "Flask-Injector"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flask_injector"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flask_injector"
 }
